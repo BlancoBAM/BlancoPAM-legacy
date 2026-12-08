@@ -1,3 +1,6 @@
+> [!WARNING]
+> **LEGACY / ARCHIVED:** This repository has been superseded by [BlancoBAM/BlancoPAM](https://github.com/BlancoBAM/BlancoPAM), which consolidates the build workflows, kernel patches, driver packs, and OS image releases.
+
 # OrangePi 4 Pro — Image Builder
 
 Automated GitHub Actions build for the **Orange Pi 4 Pro** (Allwinner A733 / `sun60iw2`).
